@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Day Made Just For You</title>
+<meta name="claude:search" content="A romantic birthday surprise website with a photo gallery, a letter, a quiz, gift coupons and a cake with candles to blow out. Burgundy, ivory and gold design.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="progress"></div>
+<nav id="dots" aria-label="Sections"></nav>
+<button id="music" aria-pressed="false">Play music</button>
+<audio id="song" src="music/song.mp3" loop preload="metadata"></audio>
+
+<main>
+<section id="welcome" class="wine" data-name="Welcome">
+  <h1 data-t="welcomeTitle"></h1>
+  <p data-t="welcomeSub"></p>
+  <button class="btn" id="open">OPEN YOUR SURPRISE</button>
+</section>
+<section id="memories" data-name="Memories"><h2>Our Little World</h2><div class="gallery" id="gallery"></div></section>
+<section id="childhood" class="blush" data-name="Little you"><h2>Before You Became My Favorite Person</h2><p data-t="childSub"></p>
+  <div class="party-scene">
+    <div class="bunting"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <span class="balloon b1"></span><span class="balloon b2"></span><div class="sticker"><img src="images/sticker.png" alt="The birthday boy when he was little"><span class="hat"></span></div>
+  </div><div class="polaroids" id="kids"></div></section>
+<section id="letter" class="wine" data-name="Letter"><h2>A Letter You Should Read Today</h2>
+  <button class="envelope big" id="env" aria-expanded="false"><span class="flap"></span><span class="seal"></span><b>Tap to open</b></button>
+  <article class="paper" id="paper" hidden></article>
+</section>
+<section id="rules" data-name="Rules"><h2>Today’s Special Rules</h2><ol class="rules" id="ruleList"></ol>
+  <h3>One question. Who’s paying today?</h3>
+  <div class="duel"><button class="btn" id="agree">You are</button><button class="btn" id="pay">I’ll pay</button></div>
+  <p id="tease" aria-live="polite"></p></section>
+<section id="plan" class="blush" data-name="Itinerary"><h2>Your Birthday Itinerary</h2><ol class="timeline" id="timeline"></ol>
+  <div class="box"><h3 id="activity" aria-live="polite">What shall we do?</h3><button id="spin">Spin for our next activity</button></div></section>
+<section id="love" class="wine" data-name="You"><h2>Little Things That Make You Special</h2><p>Tap a card to turn it over.</p><div class="flips" id="flips"></div></section>
+<section id="when" data-name="Open when"><h2>Open When…</h2><div class="three" id="whens"></div></section>
+<section id="quizSec" class="blush" data-name="Quiz"><h2>Our Little Quiz</h2><div class="box" id="quiz" aria-live="polite"></div></section>
+<section id="reasons" class="wine" data-name="Reasons"><h2>Why I Love You</h2><blockquote id="reason" aria-live="polite">There are so many reasons.</blockquote><button class="btn" id="random">Click for a random reason why I love you</button></section>
+<section id="count" data-name="Countdown"><h2>Counting Down to You</h2><div id="timer"></div></section>
+<section id="cake" class="blush" data-name="Cake"><h2>Make a Wish</h2><p id="wish" aria-live="polite">Make a wish, then tap every flame.</p>
+  <div class="cake"><div id="candles"></div></div><button class="btn" id="relight">Light them again</button></section>
+<section id="gift" class="wine" data-name="Your gift"><h2>One More Gift</h2><p>This one never runs out of love. Claim them whenever you like.</p><div class="coupons" id="coupons"></div></section>
+<section id="final" class="wine" data-name="Surprise"><div id="finalPhoto" class="arch"></div>
+  <h2 data-t="finalTitle"></h2><p data-t="finalMsg"></p><p class="last" data-t="finalLine"></p>
+  <button class="btn" id="party">Celebrate again</button>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
